@@ -1,0 +1,5 @@
+计算机网络复习重点：
+1. 能解释 TCP 三次握手每一步的作用。
+2. 能区分 IP 地址、端口和域名。
+3. 掌握 Windows 下的 ping、ipconfig、tracert 和 nslookup。
+4. 学习计划中至少安排一次命令行实践。

@@ -1,0 +1,6 @@
+Python 异常处理复习重点：
+1. 区分语法错误与运行时异常。
+2. 掌握 try、except、else 和 finally 的执行顺序。
+3. 避免无理由地使用空 except 或捕获过于宽泛的 Exception。
+4. 学会使用 raise 主动抛出异常，并了解自定义异常类。
+5. 安排一个包含 ValueError、ZeroDivisionError 和 FileNotFoundError 的练习。
